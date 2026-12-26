@@ -1,0 +1,23 @@
+# Vivado / Vitis generated files
+.Xil/
+*.cache/
+*.runs/
+*.gen/
+*.sim/
+*.hw/
+*.ip_user_files/
+*.jou
+*.log
+*.wdb
+*.dcp
+*.bit
+*.elf
+*.xsa
+*.ltx
+*.obj
+*.o
+*.a
+Debug/
+Release/
+build/
+.vscode/
